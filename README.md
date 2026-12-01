@@ -75,7 +75,7 @@ I'm currently studying Computer Engineering at Polytechnic University of Timisoa
 | 🛠️ Under Construction | **0** |
 | 📌 Planned | **0** |
 | 🔀 Forked | **3** |
-| 🚀 MVP | **3** |
+| 🚀 MVP | **2** |
 | 📋 Lab | **15** | 
 <!-- END_SECTION:portfolio_status -->
 
